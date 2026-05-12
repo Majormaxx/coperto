@@ -1,0 +1,25 @@
+{
+  "name": "coperto-cli",
+  "version": "0.1.0",
+  "description": "CLI for interacting with Coperto on Starknet",
+  "type": "module",
+  "bin": {
+    "coperto": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "starknet": "^6.11.0",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "chalk": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0",
+    "tsx": "^4.7.0"
+  }
+}
